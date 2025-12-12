@@ -1,0 +1,7 @@
+.env
+downloads/
+venv/
+__pycache__/
+student_names.csv
+session_name.session
+auto_push.sh
